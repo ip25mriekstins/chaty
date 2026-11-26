@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+
+:root {
+    --bg-color: ;
+    --color: #ffffff;
+  }
+
+.container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.input {
+    border-style: none;
+    border: solid 1px gray;
+    border-radius: 8px; 
+    padding: 12px;
+    background-color: aliceblue;
+}
+
+.inputBtn {
+    border-style: none;
+    border: solid 1px gray;
+    border-bottom: solid 2px gray;
+    border-radius: 8px;
+    background-color: aliceblue;
+}
+
+.inputBtn:hover {
+    scale: 1.1;
+    border-bottom: solid 4px gray;
+}
+
+/* chatroom.php style */
+
+
+.nav-bar {
+    height: 12%;
+    width: 100%;
+    border-bottom: solid 1px gray;
+    display: flex;
+    align-items: center;
+}
+
+.nav-bar .logobox {
+    margin-left: 20px;
+    width: 100px;
+    font-family: monospace;
+}
+
+.content {
+    height: 88%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.aside {
+    height: 100%;
+    width: 26%;
+    border-right: solid 1px gray;
+}
+
+.main-content {
+    height: 100%;
+    width: 74%;
+
+}
+
+.messages-box {
+    width: 100%;
+    height: 90%;
+}
+
+.message-input-box {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Index.php style */
+
+.formbox {
+    height: 40%;
+    width: 32%;
+    margin: auto auto;
+    border-radius: 8px;
+    border: solid 1px gray;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.choseform {
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:56px;
+    border-bottom: solid 1px gray;
+}
+
+.loginform {
+    gap: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
