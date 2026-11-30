@@ -1,13 +1,14 @@
+:root {
+    --primary-bg-color: #181D27 ;
+    --secondary-bg-color:#2D323B;
+    --color: white;
+}
+
 body {
     margin: 0;
     padding: 0;
-    background-color: aliceblue;
+    background-color: var(--primary-bg-color);
 }
-
-:root {
-    --bg-color: ;
-    --color: #ffffff;
-  }
 
 .container {
     height: 100vh;
@@ -21,7 +22,8 @@ body {
     border: solid 1px gray;
     border-radius: 8px; 
     padding: 12px;
-    background-color: aliceblue;
+    background-color: var(--secondary-bg-color);
+    color: var(--color);
 }
 
 .inputBtn {
@@ -29,7 +31,8 @@ body {
     border: solid 1px gray;
     border-bottom: solid 2px gray;
     border-radius: 8px;
-    background-color: aliceblue;
+    background-color: var(--secondary-bg-color);
+    color: var(--color);
 }
 
 .inputBtn:hover {
