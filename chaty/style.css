@@ -81,6 +81,10 @@ body {
     height: 90%;
 }
 
+.message {
+    color: var(--color);
+}
+
 .message-input-box {
     width: 100%;
     height: 10%;

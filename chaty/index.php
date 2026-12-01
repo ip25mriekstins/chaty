@@ -29,10 +29,5 @@
 
 
 
-    <script>
-        function Login() {
-            window.location.href = "http://localhost/chaty/chatroom.php";
-        }
-    </script>
 </body>
 </html>
