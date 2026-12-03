@@ -1,15 +1,17 @@
 <?php
-$servername = "127.0.0.1";
+$host = "localhost";
+$dbname = "chatyusers";
 $username = "root";
-$password = " ";
-$dbname = "chatyuserdb";
-
-// Create connection
-$conn = new mysqli($servername, $username, $password, $dbname);
-
-// Check connection
-if ($conn->connect_error) {
-  die("Connection failed: " . $conn->connect_error);
+$password = "";
+try {
+    $conn = new PDO(
+        "mysql:host=$host;dbname=$dbname",
+        $username,
+        $password
+    );
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    echo "Database connected successfully";
+} catch (PDOException $e) {
+    echo "Connection failed: " . $e->getMessage();
 }
-echo "Connected successfully";
 ?>

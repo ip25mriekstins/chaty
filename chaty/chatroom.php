@@ -1,6 +1,6 @@
 <?php
 session_start();
-$user = 'patrick';
+$user = '';
 
 ?>
 <!DOCTYPE html>
