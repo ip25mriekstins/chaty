@@ -13,10 +13,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $hash = password_hash($userPassword, PASSWORD_DEFAULT);
 
     try {
-        $stmt = $conn->prepare("INSERT INTO users (email, `password`, username) VALUES (?, ?)");
+        $stmt = $conn->prepare("INSERT INTO users (email, `password`, username) VALUES (?, ?, ?)");
         $stmt->execute([$email, $hash, $userName]);
+
+        $_SESSION['username'] = $userName;
+
         header("Location: chatroom.php");
-exit;
+        exit;
     } catch (PDOException $e) {
         echo "Registration failed: " . $e->getMessage();
     }

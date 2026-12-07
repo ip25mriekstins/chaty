@@ -1,6 +1,9 @@
 <?php
+require register.php;
 session_start();
-$user = '';
+
+$user = $_SESSION['username'];
+echo $user;
 
 ?>
 <!DOCTYPE html>
