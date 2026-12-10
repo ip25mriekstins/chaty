@@ -1,7 +1,7 @@
 <?php
 require 'database.php';
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $email = trim($_POST['email'] ?? '');
     $userPassword = $_POST['password'] ?? '';
     $userName = $_POST['username'] ?? '';
@@ -16,8 +16,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $stmt = $conn->prepare("INSERT INTO users (email, `password`, username) VALUES (?, ?, ?)");
         $stmt->execute([$email, $hash, $userName]);
 
+        session_start();
+        include 'functions.php';
+        logout();
         $_SESSION['username'] = $userName;
-
         header("Location: chatroom.php");
         exit;
     } catch (PDOException $e) {

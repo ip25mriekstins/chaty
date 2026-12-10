@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,11 +13,11 @@
                 <button class="inputBtn" style=" width: 100px; height: 26px;">LogIn</button>
                 <button class="inputBtn" style=" width: 100px; height: 26px;">Register</button>
             </div>
-            <div class="loginform">
+            <form class="loginform" action="login.php" method="post">
                 <input class="input" type="email" name="" id="" placeholder="Email address" style="height:18px; margin-top:26px;">
                 <input class="input" type="password" name="" id="" placeholder="Password" style="height:18px"> 
-                <input class="inputBtn" onclick="Login()" type="button" value="LogIn" style="width:100px; height:32px">
-            </div>
+                <input class="inputBtn" type="button" value="LogIn" style="width:100px; height:32px">
+            </form>
             <form class="registerform" action="register.php" method="POST">
                 <input required class="input" type="email" name="email" placeholder="Email address" style="height:18px; margin-top:26px;">
                 <input required class="input" type="password" name="password" placeholder="Password" style="height:18px">
@@ -27,11 +26,5 @@
             </form>
         </div>
     </div>
-
-
-
-
-
-
 </body>
 </html>

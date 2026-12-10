@@ -1,11 +1,4 @@
-<?php
-require register.php;
-session_start();
-
-$user = $_SESSION['username'];
-echo $user;
-
-?>
+<?php session_start() ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -34,7 +27,7 @@ echo $user;
     </div>
 
     <script>
-        const user = <?= json_encode($user, JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE) ?>;
+        const user = <?= json_encode($_SESSION['username'], JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE) ?>;
         const ws = new WebSocket('ws://127.0.0.1:8080');
         const input = document.querySelector('.input');
         const button = document.querySelector('.inputBtn');
