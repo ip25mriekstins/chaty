@@ -1,6 +1,6 @@
 <?php
 function logout(){
     $_SESSION['username'] = null;
-    header(location:'index.php');
+    header('location:index.php');
 }
 ?>
