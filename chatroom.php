@@ -19,7 +19,7 @@
             <div class="main-content">
                 <div class="messages-box"></div>
                 <div class="message-input-box">
-                    <input class="input" type="text" maxlength="30" autocomplete="off" style="width:90%">
+                    <input class="input" type="text"  autocomplete="off" style="width:90%">
                     <button class="inputBtn" type="button" style="height: 66%; width: 46px;">➤</button>
                 </div>
             </div>
@@ -46,7 +46,7 @@
             if (ws.readyState !== WebSocket.OPEN) return addMessage('Not connected');
 
             const text = user + ': ' + input.value;
-            if (new TextEncoder().encode(text).length > 125) return addMessage('Message too long');
+            if (new TextEncoder().encode(text).length > 7000) return addMessage('Message too long');
 
             ws.send(text);
             input.value = '';
